@@ -4,7 +4,7 @@ const userSchema = new mongoose.Schema({
     
     firstName:{
         type: String,
-        required: [true, 'Full Name is required']
+        required: [true, 'First Name is required']
     },
     lastName:{
        type: String,
